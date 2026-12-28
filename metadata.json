@@ -1,0 +1,6 @@
+{
+  "name": "India Business & DCF Intelligence Dashboard",
+  "description": "Financial intelligence terminal for Indian and international company analysis, DCF valuation, product discount profitability, import/export landed cost analysis, and AI-assisted research.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
